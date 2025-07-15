@@ -9166,12 +9166,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tiptap/extension-underline@npm:2.1.8":
-  version: 2.1.8
-  resolution: "@tiptap/extension-underline@npm:2.1.8"
+"@tiptap/extension-underline@npm:3.0.1":
+  version: 3.0.1
+  resolution: "@tiptap/extension-underline@npm:3.0.1"
   peerDependencies:
-    "@tiptap/core": ^2.0.0
-  checksum: f5af0402c0b2f20e0adecd857d2f92881166406808fe909c43a6eecf9f81ed42c4eef0b631961a17d80af8265c4fa5a617cb4a26a870eaabaaa7e55375eb4b12
+    "@tiptap/core": ^3.0.1
+  checksum: da549cc9f9738e99663d52e1db6688d2122f4beff1e7dcb8debbf47de269e3791aaaa0de0b8f7c53aa3fd5e456993d22daaaddf0b479395efa9643baa339fe0c
   languageName: node
   linkType: hard
 
@@ -27852,7 +27852,7 @@ __metadata:
     "@tiptap/extension-character-count": ^2.1.8
     "@tiptap/extension-link": 2.1.8
     "@tiptap/extension-placeholder": 2.1.8
-    "@tiptap/extension-underline": 2.1.8
+    "@tiptap/extension-underline": 3.0.1
     "@tiptap/pm": 2.1.8
     "@tiptap/react": 2.1.8
     "@tiptap/starter-kit": ^2.1.8
